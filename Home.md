@@ -1,5 +1,5 @@
 Welcome to the WAMS wiki!
-12/31/19
+2/22/20
 
 # Overview
 WAMS is a program made for the purpose of creating batch scripts quicker and without any knowledge of how they work. 

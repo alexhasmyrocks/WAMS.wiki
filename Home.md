@@ -11,4 +11,4 @@ M: Maker
 S: Script
 
 # Current Abilities
-Currently the program is in Alpha at 1.1.1.1. Currently the program allows you to create and open batch scripts, make a batch script say something, hold a batch script window open(with or without an alt message), delete lines in a batch file, clear the console window, and run a program in the background of a script.
+Currently the program is in Alpha at 2.7.5.2. Currently the program allows you to create and open batch scripts, make a batch script say something, hold a batch script window open(with or without an alt message), delete lines in a batch file, clear the console window, and run a program in the background of a script; however, with the February update now you can make and use variables, packages, and loops! 
